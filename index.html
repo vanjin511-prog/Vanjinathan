@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S. Vanjinathan | Cyber Security Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Canvas for Particle Background -->
+    <canvas id="canvas-particles"></canvas>
+    
+    <!-- Matrix digital rain overlay for subtle hacking vibe -->
+    <div class="matrix-bg"></div>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <span class="logo-symbol">&lt;/&gt;</span>
+                <h1>S. Vanjinathan</h1>
+            </div>
+            
+            <div class="mobile-menu-toggle" id="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#about"><i class="fa-solid fa-user-shield"></i> About</a></li>
+                <li><a href="#skills"><i class="fa-solid fa-microchip"></i> Skills</a></li>
+                <li><a href="#education"><i class="fa-solid fa-graduation-cap"></i> Education</a></li>
+                <li><a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-content">
+            <div class="cyber-badge">STATUS: SECURE // PORTFOLIO_V1.0</div>
+            <h2>Cyber Security Specialist</h2>
+            <div class="typing-container">
+                <span class="terminal-prompt">&gt;</span> <span class="typing-text"></span><span class="cursor">|</span>
+            </div>
+            <p class="hero-subtitle">Ethical Hacking | Cyber Security | Web Security</p>
+            
+            <!-- Beautiful interactive terminal widget -->
+            <div class="terminal-widget">
+                <div class="terminal-header">
+                    <div class="terminal-buttons">
+                        <span class="btn-close"></span>
+                        <span class="btn-minimize"></span>
+                        <span class="btn-maximize"></span>
+                    </div>
+                    <div class="terminal-title">vanjinathan@sec-ops: ~</div>
+                </div>
+                <div class="terminal-body">
+                    <div class="terminal-line"><span class="t-prompt">vanjinathan@sec-ops:~$</span> <span class="t-command">init_portfolio --verbose</span></div>
+                    <div class="terminal-line t-response">Initializing cyber-defense framework...</div>
+                    <div class="terminal-line t-response">Status: <span class="text-green">ONLINE</span></div>
+                    <div class="terminal-line t-response">Primary Directives: Ethical Hacking, Network Security, Secure Web Development.</div>
+                    <div class="terminal-line"><span class="t-prompt">vanjinathan@sec-ops:~$</span> <span class="t-command">whoami</span></div>
+                    <div class="terminal-line t-response">S. Vanjinathan - Cyber Security Professional & Developer.</div>
+                    <div class="terminal-line"><span class="t-prompt">vanjinathan@sec-ops:~$</span> <span class="t-cursor">_</span></div>
+                </div>
+            </div>
+
+            <button class="explore-btn" onclick="scrollToSection()">
+                Explore System <i class="fa-solid fa-arrow-down-long"></i>
+            </button>
+        </div>
+    </section>
+
+    <div class="container">
+        <section id="about">
+            <div class="section-header">
+                <span class="sec-number">01</span>
+                <h2>About Me</h2>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-text-card">
+                    <p>
+                        My name is <strong class="glow-text">S. Vanjinathan</strong>. I completed my
+                        <strong>BCA (Bachelor of Computer Applications)</strong> from
+                        <strong>Annamalai University</strong>.
+                    </p>
+                    <p>
+                        I am deeply passionate about defending applications and networks from vulnerabilities. My primary areas of focus include <strong>Cyber Security</strong>, <strong>Ethical Hacking</strong>, <strong>Network Security</strong>, and <strong>Secure Web Development</strong>.
+                    </p>
+                    <p>
+                        I enjoy understanding how attackers think in order to build robust defenses, auditing codebases for vulnerabilities, and architecting secure systems from the ground up.
+                    </p>
+                </div>
+                
+                <div class="about-metrics">
+                    <div class="metric-card">
+                        <div class="metric-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <div class="metric-val">100%</div>
+                        <div class="metric-label">Secured Mindset</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon"><i class="fa-solid fa-code"></i></div>
+                        <div class="metric-val">Clean</div>
+                        <div class="metric-label">Code Standards</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <div class="section-header">
+                <span class="sec-number">02</span>
+                <h2>Professional Skills</h2>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="cards">
+                <div class="card" data-skill="security">
+                    <div class="card-icon"><i class="fa-solid fa-shield-virus"></i></div>
+                    <h3>Cyber Security</h3>
+                    <p>Protecting systems, networks, and programs from digital attacks.</p>
+                    <span class="card-badge">Core</span>
+                </div>
+                <div class="card" data-skill="hacking">
+                    <div class="card-icon"><i class="fa-solid fa-terminal"></i></div>
+                    <h3>Ethical Hacking</h3>
+                    <p>Authorized penetration testing to bypass system security and identify vulnerabilities.</p>
+                    <span class="card-badge">Core</span>
+                </div>
+                <div class="card" data-skill="network">
+                    <div class="card-icon"><i class="fa-solid fa-network-wired"></i></div>
+                    <h3>Network Security</h3>
+                    <p>Securing network infrastructure, configuring firewalls, and monitoring traffic.</p>
+                    <span class="card-badge">Core</span>
+                </div>
+                <div class="card" data-skill="web">
+                    <div class="card-icon"><i class="fa-solid fa-lock"></i></div>
+                    <h3>Web Security</h3>
+                    <p>Preventing cross-site scripting (XSS), SQL injections, and securing APIs.</p>
+                    <span class="card-badge">Core</span>
+                </div>
+                <div class="card" data-skill="html">
+                    <div class="card-icon"><i class="fa-brands fa-html5"></i></div>
+                    <h3>HTML</h3>
+                    <p>Structuring clean, semantic web layouts that conform to modern W3C standards.</p>
+                    <span class="card-badge">Development</span>
+                </div>
+                <div class="card" data-skill="css">
+                    <div class="card-icon"><i class="fa-brands fa-css3-alt"></i></div>
+                    <h3>CSS</h3>
+                    <p>Designing responsive layouts using grid, flexbox, transitions, and keyframe animations.</p>
+                    <span class="card-badge">Development</span>
+                </div>
+                <div class="card" data-skill="js">
+                    <div class="card-icon"><i class="fa-brands fa-js"></i></div>
+                    <h3>JavaScript</h3>
+                    <p>Creating dynamic interfaces, manipulating the DOM, and performing asynchronous actions.</p>
+                    <span class="card-badge">Development</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="education">
+            <div class="section-header">
+                <span class="sec-number">03</span>
+                <h2>Education</h2>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="edu-box-container">
+                <div class="edu-card">
+                    <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <div class="edu-content">
+                        <span class="edu-duration">Undergraduate Degree</span>
+                        <h3>Bachelor of Computer Applications (BCA)</h3>
+                        <p class="edu-institution"><i class="fa-solid fa-university"></i> Annamalai University</p>
+                        <p class="edu-description">Acquired a strong foundation in computer science fundamentals, including database management systems, software engineering, networking, and application programming.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="section-header">
+                <span class="sec-number">04</span>
+                <h2>Contact</h2>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>Have a security challenge, a project in mind, or just want to chat about hacking and network defense? Drop me a message!</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h4>Email</h4>
+                                <p><a href="mailto:yourmail@example.com">yourmail@example.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Tamil Nadu, India</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon-box"><i class="fa-solid fa-key"></i></div>
+                            <div>
+                                <h4>PGP Key</h4>
+                                <p>0x8F2E...4A7B</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fa-brands fa-github"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-solid fa-fingerprint"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Beautiful interactive contact form -->
+                <div class="contact-form-container">
+                    <form id="contact-form" onsubmit="event.preventDefault(); alert('Message sent successfully! (Simulation)');">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email_addr">Email</label>
+                                <input type="email" id="email_addr" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" placeholder="Security Assessment Request" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" placeholder="Details of your request..." required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            Send Secure Message <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>© 2026 S. Vanjinathan | Cyber Security Portfolio</p>
+            <p class="footer-security-note"><i class="fa-solid fa-shield-halved"></i> Traffic encrypted using simulated SHA-256 protocols</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
